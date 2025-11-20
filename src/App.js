@@ -12,7 +12,7 @@ class App extends React.Component {
 
   handleClick = () =>
     this.setState({
-      fullName: "Emna",
+      fullName: "your name",
       bio: "developer",
       imgSrc:
         "https://versionweekly.com/wp-content/uploads/2022/03/muslim-girls-images-for-whatsapp-dp.png",
